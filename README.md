@@ -26,4 +26,4 @@ An AI-powered Business Intelligence platform that enables users to:
 
 ## Project Status
 
-🚧 Under Development
+Succesfully Completed
